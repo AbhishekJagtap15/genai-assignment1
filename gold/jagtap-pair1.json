@@ -1,0 +1,21 @@
+{
+  "pair_id": "jagtap-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "Replacing the dot product with a multi-layer perceptron (NeuMF / MLP) improves recommendation accuracy over matrix factorization on MovieLens-1M and Pinterest.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2, Table 2 and Figure 4: NeuMF outperforms MF/BPR baselines on HR@10 and NDCG@10 on MovieLens-1M and Pinterest.",
+  "evidence_b": "Section 4, Figure 1 and Table 1: with properly tuned hyperparameters, a dot-product MF matches or exceeds NeuMF/MLP on the same datasets and metrics; Section 3 argues an MLP learns the dot product poorly.",
+  "explanation": "Paper A reports that learned MLP similarity beats the dot product. Paper B re-runs the same experimental setup with stronger, properly tuned matrix factorization baselines and finds the improvement disappears, attributing Paper A's result to weak baselines rather than to a better model."
+}

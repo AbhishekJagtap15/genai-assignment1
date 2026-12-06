@@ -1,0 +1,21 @@
+{
+  "pair_id": "jagtap-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models show emergent abilities: sharp, unpredictable jumps in task performance that appear only above a certain model scale.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 3, Figure 2 and Table 1: on BIG-Bench and other tasks, accuracy stays near random for small models and jumps sharply for models above roughly 10^22 to 10^23 training FLOPs, listed as over 100 emergent abilities.",
+  "evidence_b": "Sections 3 and 4, Figures 2 to 4: when the same models are scored with linear or continuous metrics (token edit distance, Brier score) instead of exact-match accuracy, performance improves smoothly and predictably with scale; the jumps appear only under discontinuous metrics and small test sets.",
+  "explanation": "Both papers look at the same models and benchmarks. Paper A defines emergence as a discontinuous jump in a task metric and reports many such jumps. Paper B argues the jumps are an artefact of the choice of nonlinear, all-or-nothing metrics and of sparse evaluation points, not a property of the models. The disagreement is mainly about how emergence is defined and measured, so the conflict is a definition and scope mismatch rather than contradictory data."
+}

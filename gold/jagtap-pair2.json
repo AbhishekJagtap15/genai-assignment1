@@ -1,0 +1,21 @@
+{
+  "pair_id": "jagtap-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+    "authors": "Haoyi Zhou, Shanghang Zhang, Jieqi Peng, Shuai Zhang, Jianxin Li, Hui Xiong, Wancai Zhang",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2012.07436"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Ailing Zeng, Muxi Chen, Lei Zhang, Qiang Xu",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Transformer-based models (Informer) substantially outperform existing methods on long-sequence time-series forecasting benchmarks such as ETT, Weather and Electricity.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 4, Table 1: Informer achieves the lowest MSE/MAE against LSTM, ARIMA, Prophet and other Transformer baselines on ETTh1, ETTh2, ETTm1, Weather and ECL for all horizons.",
+  "evidence_b": "Section 4, Table 2: a one-layer linear model (DLinear/NLinear) beats Informer, Autoformer and FEDformer on the same datasets, often by a large margin; Section 3 argues that permutation-invariant self-attention loses temporal order.",
+  "explanation": "Paper A claims Transformer attention is the key to accurate long-horizon forecasting and shows Informer beating all baselines. Paper B tests the same benchmarks against a trivial linear baseline that Paper A never included and finds the linear model wins, concluding that the reported gains came from weak comparisons rather than from the architecture."
+}
